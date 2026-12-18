@@ -1,0 +1,5 @@
+# EDIT: replace www.curovapharma.com with your real domain
+User-agent: *
+Allow: /
+
+Sitemap: https://www.curovapharma.com/sitemap.xml
